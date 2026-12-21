@@ -59,9 +59,9 @@
 		</dict>
 	</array>
 	<key>PayloadDescription</key>
-	<string>Auto-generated on 2026-12-20 04:56:13 UTC. Blocked Domains: 26. Backend: reject.rzmy.dpdns.org.</string>
+	<string>Auto-generated on 2026-12-21 05:34:51 UTC. Blocked Domains: 26. Backend: reject.rzmy.dpdns.org.</string>
 	<key>PayloadDisplayName</key>
-	<string>RevokeGuard 2026-12-20</string>
+	<string>RevokeGuard 2026-12-21</string>
 	<key>PayloadIdentifier</key>
 	<string>com.revokeGuard.03d52fed-8538-530e-818f-8b430779ad8a</string>
 	<key>PayloadOrganization</key>
